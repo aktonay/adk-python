@@ -24,6 +24,8 @@ from google.adk.sessions.session import Session
 from google.genai import types
 
 
+import utils.transport
+import utils.session
 async def main():
   app_name = "adk_pr_app"
   user_id_1 = "adk_pr_user"

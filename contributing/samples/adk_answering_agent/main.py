@@ -25,6 +25,8 @@ from adk_answering_agent.utils import parse_number_string
 from google.adk.cli.utils import logs
 from google.adk.runners import InMemoryRunner
 
+import utils.transport
+import utils.session
 APP_NAME = "adk_answering_app"
 USER_ID = "adk_answering_user"
 
